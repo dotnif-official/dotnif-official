@@ -23,7 +23,7 @@
   </p>
 
   <br>
-  <img src="./terminal.gif" alt="DotNif Studio Terminal" width="700" />
+  <img src="./terminal.svg" alt="DotNif Studio Terminal" width="700" />
 </div>
 
 ---
